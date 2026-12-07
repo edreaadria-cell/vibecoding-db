@@ -1,0 +1,8 @@
+Lanjutkan pada database yang sama. Kerjakan tiga hal berikut, dan tunjukkan hasil
+query-nya, bukan hanya perintahnya.
+1. Satu query analitik yang menjawab: Toko Kelontong Bu Ratna. Query harus
+   memakai JOIN sedikitnya tiga tabel dan GROUP BY dengan HAVING.
+2. Satu perubahan struktur yang menurutmu perlu (ALTER TABLE: tambah kolom, tambah
+   indeks, atau tambah batasan), beserta alasan mengapa perlu.
+3. Satu perbaikan data yang sudah terlanjur salah, dengan UPDATE yang dibatasi
+   WHERE — tunjukkan keadaan sebelum dan sesudah.

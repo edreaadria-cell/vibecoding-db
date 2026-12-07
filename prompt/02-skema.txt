@@ -1,0 +1,8 @@
+Sekarang periksa database yang baru kamu buat, tanpa mengubah data apa pun.
+1. Daftar setiap tabel beserta jumlah barisnya.
+2. Jelaskan relasi antar tabel: tabel mana menunjuk ke mana, dan apa yang terjadi
+   kalau satu baris induk dihapus.
+3. Tunjukkan tiga hal yang meragukan pada hasil kerjamu sendiri — kolom bertipe
+   kurang tepat, data contoh yang tidak masuk akal, atau aturan kasus yang belum
+   terwakili.
+4. Untuk setiap temuan, sertakan query yang kamu pakai untuk membuktikannya.
